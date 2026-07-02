@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgroLogic</title>
+  <link rel="stylesheet" href="agropreco.css" />
+</head>
+<body>
+  <main class="page-shell">
+    <section class="screen screen-login">
+      <div class="card">
+        <div class="brand">
+          <div class="brand-icon"></div>
+          <div>
+            <h1>AgroLogic</h1>
+            <p>Precificação de Gado</p>
+          </div>
+        </div>
+        <h2>Acesse sua conta</h2>
+        <form>
+          <label>
+            Usuário
+            <input type="text" placeholder="Digite seu usuário" />
+          </label>
+          <label>
+            Senha
+            <input type="password" placeholder="Digite sua senha" />
+          </label>
+          <button type="submit">Entrar</button>
+        </form>
+        <div class="footer-text">
+          <span>ou</span>
+          <p>Ainda não tem uma conta? <a href="#">Cadastrar</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen screen-list">
+      <div class="card">
+        <header class="list-header">
+          <div>
+            <h2>Animais Cadastrados</h2>
+            <p>Visualize os dados rapidinho</p>
+          </div>
+          <button class="primary-button">+ Novo Animal</button>
+        </header>
+        <div class="search-box">
+          <input type="search" placeholder="Buscar animal..." />
+        </div>
+        <div class="table">
+          <div class="table-row table-head">
+            <span>Raça</span>
+            <span>Sexo</span>
+            <span>Idade</span>
+            <span>Peso</span>
+            <span>Preço</span>
+          </div>
+          <div class="table-row"><span>Nelore</span><span>Macho</span><span>24m</span><span>520</span><span>R$ 12,48</span></div>
+          <div class="table-row"><span>Angus</span><span>Macho</span><span>18m</span><span>480</span><span>R$ 13,15</span></div>
+          <div class="table-row"><span>Nelore</span><span>Fêmea</span><span>36m</span><span>450</span><span>R$ 11,20</span></div>
+          <div class="table-row"><span>Brangus</span><span>Macho</span><span>20m</span><span>500</span><span>R$ 12,90</span></div>
+          <div class="table-row"><span>Nelore</span><span>Fêmea</span><span>30m</span><span>430</span><span>R$ 10,75</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen screen-form">
+      <div class="card">
+        <header>
+          <h2>Novo Animal</h2>
+        </header>
+        <div class="form-group">
+          <label>
+            Raça
+            <select>
+              <option>Selecione a raça</option>
+              <option>Nelore</option>
+              <option>Angus</option>
+              <option>Brangus</option>
+            </select>
+          </label>
+          <label>
+            Sexo
+            <select>
+              <option>Selecione o sexo</option>
+              <option>Macho</option>
+              <option>Fêmea</option>
+            </select>
+          </label>
+          <label>
+            Idade
+            <div class="input-inline">
+              <input type="text" placeholder="Informe a idade" />
+              <span>meses</span>
+            </div>
+          </label>
+          <label>
+            Peso
+            <div class="input-inline">
+              <input type="text" placeholder="Informe o peso" />
+              <span>kg</span>
+            </div>
+          </label>
+        </div>
+        <div class="price-card">
+          <p>Preço Estimado</p>
+          <strong>R$ 0,00</strong>
+          <small>Com base nos dados informados.</small>
+        </div>
+        <div class="button-row">
+          <button class="primary-button">Salvar</button>
+          <button class="secondary-button" type="button">Cancelar</button>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
